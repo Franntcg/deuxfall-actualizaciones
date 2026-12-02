@@ -1,7 +1,23 @@
 {
   "instalador": 1,
-  "parche": 0,
-  "notas": "",
-  "archivos": {},
+  "parche": 1,
+  "notas": "Nuevos emblemas para piedra, papel o tijera.",
+  "archivos": {
+    "windows": {
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-1-windows.pck",
+      "bytes": 667364,
+      "sha256": "baf1a2f318a968637945a18c591eb1b27673230841282afff50e5617f8cc2c3b"
+    },
+    "android": {
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-1-android.pck",
+      "bytes": 667364,
+      "sha256": "baf1a2f318a968637945a18c591eb1b27673230841282afff50e5617f8cc2c3b"
+    },
+    "linux": {
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-1-linux.pck",
+      "bytes": 667364,
+      "sha256": "baf1a2f318a968637945a18c591eb1b27673230841282afff50e5617f8cc2c3b"
+    }
+  },
   "instaladores": {}
 }
