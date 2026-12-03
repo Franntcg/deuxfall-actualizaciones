@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 2,
-  "notas": "Buzón nuevo con novedades, premio diario, polvo para crear cartas, dados nuevos, gestos online y más.",
+  "parche": 3,
+  "notas": "Ajustes y mejoras.",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-2-windows.pck",
-      "bytes": 1669356,
-      "sha256": "98b719a56ee9d48e5efc4f568040658830fd8bc07251ffff298ec6c3e4a33199"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-3-windows.pck",
+      "bytes": 3664496,
+      "sha256": "370d8bb7bbca5eb8a3201b5f8bf41f92c5b554067a1c1229eb44162a48e64440"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-2-android.pck",
-      "bytes": 1669356,
-      "sha256": "98b719a56ee9d48e5efc4f568040658830fd8bc07251ffff298ec6c3e4a33199"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-3-android.pck",
+      "bytes": 3664496,
+      "sha256": "370d8bb7bbca5eb8a3201b5f8bf41f92c5b554067a1c1229eb44162a48e64440"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-2-linux.pck",
-      "bytes": 1669356,
-      "sha256": "98b719a56ee9d48e5efc4f568040658830fd8bc07251ffff298ec6c3e4a33199"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-3-linux.pck",
+      "bytes": 3664496,
+      "sha256": "370d8bb7bbca5eb8a3201b5f8bf41f92c5b554067a1c1229eb44162a48e64440"
     }
   },
   "instaladores": {}
