@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 1,
-  "notas": "Nuevos emblemas para piedra, papel o tijera.",
+  "parche": 2,
+  "notas": "Buzón nuevo con novedades, premio diario, polvo para crear cartas, dados nuevos, gestos online y más.",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-1-windows.pck",
-      "bytes": 667364,
-      "sha256": "baf1a2f318a968637945a18c591eb1b27673230841282afff50e5617f8cc2c3b"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-2-windows.pck",
+      "bytes": 1669356,
+      "sha256": "98b719a56ee9d48e5efc4f568040658830fd8bc07251ffff298ec6c3e4a33199"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-1-android.pck",
-      "bytes": 667364,
-      "sha256": "baf1a2f318a968637945a18c591eb1b27673230841282afff50e5617f8cc2c3b"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-2-android.pck",
+      "bytes": 1669356,
+      "sha256": "98b719a56ee9d48e5efc4f568040658830fd8bc07251ffff298ec6c3e4a33199"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-1-linux.pck",
-      "bytes": 667364,
-      "sha256": "baf1a2f318a968637945a18c591eb1b27673230841282afff50e5617f8cc2c3b"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-2-linux.pck",
+      "bytes": 1669356,
+      "sha256": "98b719a56ee9d48e5efc4f568040658830fd8bc07251ffff298ec6c3e4a33199"
     }
   },
   "instaladores": {}
