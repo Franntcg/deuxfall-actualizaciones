@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 5,
+  "parche": 6,
   "notas": "Ajustes y mejoras.",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-5-windows.pck",
-      "bytes": 4513220,
-      "sha256": "55806df03cab7dc5a1554e1b9603137c1e8d02821e4de1b587db55808bea3a00"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-6-windows.pck",
+      "bytes": 4945912,
+      "sha256": "c4ee3e50c8cc73a579e0191dbf4966499b985a942bddd1a87d83576d70751520"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-5-android.pck",
-      "bytes": 4513220,
-      "sha256": "55806df03cab7dc5a1554e1b9603137c1e8d02821e4de1b587db55808bea3a00"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-6-android.pck",
+      "bytes": 4945912,
+      "sha256": "c4ee3e50c8cc73a579e0191dbf4966499b985a942bddd1a87d83576d70751520"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-5-linux.pck",
-      "bytes": 4513220,
-      "sha256": "55806df03cab7dc5a1554e1b9603137c1e8d02821e4de1b587db55808bea3a00"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-6-linux.pck",
+      "bytes": 4945912,
+      "sha256": "c4ee3e50c8cc73a579e0191dbf4966499b985a942bddd1a87d83576d70751520"
     }
   },
   "instaladores": {}
