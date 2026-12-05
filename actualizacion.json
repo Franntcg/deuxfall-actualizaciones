@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 8,
-  "notas": "Glosario, avisos más claros, vista previa de combate y golpes con más fuerza.",
+  "parche": 9,
+  "notas": "Modo práctica, IA más lista, curva de costos, filtros, consejos y visor en celular",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-8-windows.pck",
-      "bytes": 5018864,
-      "sha256": "b9a5c69e5d53372fe85bd8de90d87d04988980e2720775b1f161cb2cb057497d"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-9-windows.pck",
+      "bytes": 5180836,
+      "sha256": "db49aadba86d1abb259825c5500b18c92f30feb926ed1b672125b85d5c202092"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-8-android.pck",
-      "bytes": 5018864,
-      "sha256": "b9a5c69e5d53372fe85bd8de90d87d04988980e2720775b1f161cb2cb057497d"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-9-android.pck",
+      "bytes": 5180836,
+      "sha256": "db49aadba86d1abb259825c5500b18c92f30feb926ed1b672125b85d5c202092"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-8-linux.pck",
-      "bytes": 5018864,
-      "sha256": "b9a5c69e5d53372fe85bd8de90d87d04988980e2720775b1f161cb2cb057497d"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-9-linux.pck",
+      "bytes": 5180836,
+      "sha256": "db49aadba86d1abb259825c5500b18c92f30feb926ed1b672125b85d5c202092"
     }
   },
   "instaladores": {}
