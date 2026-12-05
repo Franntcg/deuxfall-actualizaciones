@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 7,
-  "notas": "Inicio de sesión obligatorio, mazos más seguros en la nube y mejoras de menús.",
+  "parche": 8,
+  "notas": "Glosario, avisos más claros, vista previa de combate y golpes con más fuerza.",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-7-windows.pck",
-      "bytes": 4987364,
-      "sha256": "73046b97f3a136abefbeabaa2d959b7dfb6d613691ad31deff66b5ece57ad484"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-8-windows.pck",
+      "bytes": 5018864,
+      "sha256": "b9a5c69e5d53372fe85bd8de90d87d04988980e2720775b1f161cb2cb057497d"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-7-android.pck",
-      "bytes": 4987364,
-      "sha256": "73046b97f3a136abefbeabaa2d959b7dfb6d613691ad31deff66b5ece57ad484"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-8-android.pck",
+      "bytes": 5018864,
+      "sha256": "b9a5c69e5d53372fe85bd8de90d87d04988980e2720775b1f161cb2cb057497d"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-7-linux.pck",
-      "bytes": 4987364,
-      "sha256": "73046b97f3a136abefbeabaa2d959b7dfb6d613691ad31deff66b5ece57ad484"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-8-linux.pck",
+      "bytes": 5018864,
+      "sha256": "b9a5c69e5d53372fe85bd8de90d87d04988980e2720775b1f161cb2cb057497d"
     }
   },
   "instaladores": {}
