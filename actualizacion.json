@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 6,
-  "notas": "Ajustes y mejoras.",
+  "parche": 7,
+  "notas": "Inicio de sesión obligatorio, mazos más seguros en la nube y mejoras de menús.",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-6-windows.pck",
-      "bytes": 4945912,
-      "sha256": "c4ee3e50c8cc73a579e0191dbf4966499b985a942bddd1a87d83576d70751520"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-7-windows.pck",
+      "bytes": 4987364,
+      "sha256": "73046b97f3a136abefbeabaa2d959b7dfb6d613691ad31deff66b5ece57ad484"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-6-android.pck",
-      "bytes": 4945912,
-      "sha256": "c4ee3e50c8cc73a579e0191dbf4966499b985a942bddd1a87d83576d70751520"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-7-android.pck",
+      "bytes": 4987364,
+      "sha256": "73046b97f3a136abefbeabaa2d959b7dfb6d613691ad31deff66b5ece57ad484"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-6-linux.pck",
-      "bytes": 4945912,
-      "sha256": "c4ee3e50c8cc73a579e0191dbf4966499b985a942bddd1a87d83576d70751520"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-7-linux.pck",
+      "bytes": 4987364,
+      "sha256": "73046b97f3a136abefbeabaa2d959b7dfb6d613691ad31deff66b5ece57ad484"
     }
   },
   "instaladores": {}
