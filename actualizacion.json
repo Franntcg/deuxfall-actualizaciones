@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 9,
-  "notas": "Modo práctica, IA más lista, curva de costos, filtros, consejos y visor en celular",
+  "parche": 10,
+  "notas": "Nivel de jugador, logros, entrada VS, mejores cartas y accesibilidad",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-9-windows.pck",
-      "bytes": 5180836,
-      "sha256": "db49aadba86d1abb259825c5500b18c92f30feb926ed1b672125b85d5c202092"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-10-windows.pck",
+      "bytes": 5226976,
+      "sha256": "e7e4f4fbfd0b56f84ee588cd3dc73aad6fe34c3311cc348fef280d15b3e89c78"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-9-android.pck",
-      "bytes": 5180836,
-      "sha256": "db49aadba86d1abb259825c5500b18c92f30feb926ed1b672125b85d5c202092"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-10-android.pck",
+      "bytes": 5226976,
+      "sha256": "e7e4f4fbfd0b56f84ee588cd3dc73aad6fe34c3311cc348fef280d15b3e89c78"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-9-linux.pck",
-      "bytes": 5180836,
-      "sha256": "db49aadba86d1abb259825c5500b18c92f30feb926ed1b672125b85d5c202092"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-10-linux.pck",
+      "bytes": 5226976,
+      "sha256": "e7e4f4fbfd0b56f84ee588cd3dc73aad6fe34c3311cc348fef280d15b3e89c78"
     }
   },
   "instaladores": {}
