@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 11,
-  "notas": "Mazos estructurados, mazo de regalo para jugadores nuevos y consejos de carga",
+  "parche": 12,
+  "notas": "Ventanas que se deslizan en el celular",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-11-windows.pck",
-      "bytes": 5266496,
-      "sha256": "9eeaf0796b6768e76bffa477d1bc700b79926ecfde2206150d834c94a0345595"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-12-windows.pck",
+      "bytes": 5268692,
+      "sha256": "1e820c245f9c62223973434d90fc685ac79d81ff84b135a2bcd716cfe8118e63"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-11-android.pck",
-      "bytes": 5266496,
-      "sha256": "9eeaf0796b6768e76bffa477d1bc700b79926ecfde2206150d834c94a0345595"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-12-android.pck",
+      "bytes": 5268692,
+      "sha256": "1e820c245f9c62223973434d90fc685ac79d81ff84b135a2bcd716cfe8118e63"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-11-linux.pck",
-      "bytes": 5266496,
-      "sha256": "9eeaf0796b6768e76bffa477d1bc700b79926ecfde2206150d834c94a0345595"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-12-linux.pck",
+      "bytes": 5268692,
+      "sha256": "1e820c245f9c62223973434d90fc685ac79d81ff84b135a2bcd716cfe8118e63"
     }
   },
   "instaladores": {}
