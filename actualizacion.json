@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 12,
-  "notas": "Ventanas que se deslizan en el celular",
+  "parche": 13,
+  "notas": "En línea en tiempo real",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-12-windows.pck",
-      "bytes": 5268692,
-      "sha256": "1e820c245f9c62223973434d90fc685ac79d81ff84b135a2bcd716cfe8118e63"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-13-windows.pck",
+      "bytes": 5291072,
+      "sha256": "09efdfabedb62abfe2ec2b1dfb4e42886d88f77dc5d5d0077de76d1d5b99d15c"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-12-android.pck",
-      "bytes": 5268692,
-      "sha256": "1e820c245f9c62223973434d90fc685ac79d81ff84b135a2bcd716cfe8118e63"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-13-android.pck",
+      "bytes": 5291072,
+      "sha256": "09efdfabedb62abfe2ec2b1dfb4e42886d88f77dc5d5d0077de76d1d5b99d15c"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-12-linux.pck",
-      "bytes": 5268692,
-      "sha256": "1e820c245f9c62223973434d90fc685ac79d81ff84b135a2bcd716cfe8118e63"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-13-linux.pck",
+      "bytes": 5291072,
+      "sha256": "09efdfabedb62abfe2ec2b1dfb4e42886d88f77dc5d5d0077de76d1d5b99d15c"
     }
   },
   "instaladores": {}
