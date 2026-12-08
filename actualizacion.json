@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 13,
-  "notas": "En línea en tiempo real",
+  "parche": 14,
+  "notas": "Arreglo: el juego se cerraba tras varias partidas contra la IA",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-13-windows.pck",
-      "bytes": 5291072,
-      "sha256": "09efdfabedb62abfe2ec2b1dfb4e42886d88f77dc5d5d0077de76d1d5b99d15c"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-14-windows.pck",
+      "bytes": 5291376,
+      "sha256": "55fbd1298c650f4396dcbf6e6f42f3df5ad17be7ed38835e8cf1347b53dc1545"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-13-android.pck",
-      "bytes": 5291072,
-      "sha256": "09efdfabedb62abfe2ec2b1dfb4e42886d88f77dc5d5d0077de76d1d5b99d15c"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-14-android.pck",
+      "bytes": 5291376,
+      "sha256": "55fbd1298c650f4396dcbf6e6f42f3df5ad17be7ed38835e8cf1347b53dc1545"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-13-linux.pck",
-      "bytes": 5291072,
-      "sha256": "09efdfabedb62abfe2ec2b1dfb4e42886d88f77dc5d5d0077de76d1d5b99d15c"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-14-linux.pck",
+      "bytes": 5291376,
+      "sha256": "55fbd1298c650f4396dcbf6e6f42f3df5ad17be7ed38835e8cf1347b53dc1545"
     }
   },
   "instaladores": {}
