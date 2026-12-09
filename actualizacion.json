@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 14,
-  "notas": "Arreglo: el juego se cerraba tras varias partidas contra la IA",
+  "parche": 15,
+  "notas": "Tableros, partidas amistosas, repeticiones, espectador, códigos de mazo, vitrina, álbumes y arreglos",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-14-windows.pck",
-      "bytes": 5291376,
-      "sha256": "55fbd1298c650f4396dcbf6e6f42f3df5ad17be7ed38835e8cf1347b53dc1545"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-15-windows.pck",
+      "bytes": 5319428,
+      "sha256": "73e39e0c898efa95c5ba788ae10b693dbdd3c90cb7ba7d6abcf56432a8290da6"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-14-android.pck",
-      "bytes": 5291376,
-      "sha256": "55fbd1298c650f4396dcbf6e6f42f3df5ad17be7ed38835e8cf1347b53dc1545"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-15-android.pck",
+      "bytes": 5319428,
+      "sha256": "73e39e0c898efa95c5ba788ae10b693dbdd3c90cb7ba7d6abcf56432a8290da6"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-14-linux.pck",
-      "bytes": 5291376,
-      "sha256": "55fbd1298c650f4396dcbf6e6f42f3df5ad17be7ed38835e8cf1347b53dc1545"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-15-linux.pck",
+      "bytes": 5319428,
+      "sha256": "73e39e0c898efa95c5ba788ae10b693dbdd3c90cb7ba7d6abcf56432a8290da6"
     }
   },
   "instaladores": {}
