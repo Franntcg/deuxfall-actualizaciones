@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 15,
-  "notas": "Tableros, partidas amistosas, repeticiones, espectador, códigos de mazo, vitrina, álbumes y arreglos",
+  "parche": 16,
+  "notas": "Tableros más livianos en el celular",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-15-windows.pck",
-      "bytes": 5319428,
-      "sha256": "73e39e0c898efa95c5ba788ae10b693dbdd3c90cb7ba7d6abcf56432a8290da6"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-16-windows.pck",
+      "bytes": 5321252,
+      "sha256": "28f084a58c61cb43189bbcfc6c9a773db050dce804c53d9d9636a967d5b3c739"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-15-android.pck",
-      "bytes": 5319428,
-      "sha256": "73e39e0c898efa95c5ba788ae10b693dbdd3c90cb7ba7d6abcf56432a8290da6"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-16-android.pck",
+      "bytes": 5321252,
+      "sha256": "28f084a58c61cb43189bbcfc6c9a773db050dce804c53d9d9636a967d5b3c739"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-15-linux.pck",
-      "bytes": 5319428,
-      "sha256": "73e39e0c898efa95c5ba788ae10b693dbdd3c90cb7ba7d6abcf56432a8290da6"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-16-linux.pck",
+      "bytes": 5321252,
+      "sha256": "28f084a58c61cb43189bbcfc6c9a773db050dce804c53d9d9636a967d5b3c739"
     }
   },
   "instaladores": {}
