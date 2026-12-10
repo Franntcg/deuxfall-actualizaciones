@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 21,
-  "notas": "Arreglo del botón de inicio de sesión",
+  "parche": 22,
+  "notas": "Buzón, borrar cuentas, Aimira, Lagartín",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-21-windows.pck",
-      "bytes": 5327224,
-      "sha256": "a0a6b0bc983c55908cd3fb16e98f44933dd6831b32a745c21c71bd90177eac37"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-22-windows.pck",
+      "bytes": 5359180,
+      "sha256": "66750333c774f8cc8f8971d311c04eb9aed25453a2c10b109d4c4067d0abf7c7"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-21-android.pck",
-      "bytes": 5327224,
-      "sha256": "a0a6b0bc983c55908cd3fb16e98f44933dd6831b32a745c21c71bd90177eac37"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-22-android.pck",
+      "bytes": 5359180,
+      "sha256": "66750333c774f8cc8f8971d311c04eb9aed25453a2c10b109d4c4067d0abf7c7"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-21-linux.pck",
-      "bytes": 5327224,
-      "sha256": "a0a6b0bc983c55908cd3fb16e98f44933dd6831b32a745c21c71bd90177eac37"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-22-linux.pck",
+      "bytes": 5359180,
+      "sha256": "66750333c774f8cc8f8971d311c04eb9aed25453a2c10b109d4c4067d0abf7c7"
     }
   },
   "instaladores": {}
