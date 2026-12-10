@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 16,
-  "notas": "Tableros más livianos en el celular",
+  "parche": 17,
+  "notas": "Caja negra para cierres",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-16-windows.pck",
-      "bytes": 5321252,
-      "sha256": "28f084a58c61cb43189bbcfc6c9a773db050dce804c53d9d9636a967d5b3c739"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-17-windows.pck",
+      "bytes": 5325304,
+      "sha256": "72ecbff8d11d189e1d5f8a7b04ebddae2e4e8371007734ebf85f67e39899fcb6"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-16-android.pck",
-      "bytes": 5321252,
-      "sha256": "28f084a58c61cb43189bbcfc6c9a773db050dce804c53d9d9636a967d5b3c739"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-17-android.pck",
+      "bytes": 5325304,
+      "sha256": "72ecbff8d11d189e1d5f8a7b04ebddae2e4e8371007734ebf85f67e39899fcb6"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-16-linux.pck",
-      "bytes": 5321252,
-      "sha256": "28f084a58c61cb43189bbcfc6c9a773db050dce804c53d9d9636a967d5b3c739"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-17-linux.pck",
+      "bytes": 5325304,
+      "sha256": "72ecbff8d11d189e1d5f8a7b04ebddae2e4e8371007734ebf85f67e39899fcb6"
     }
   },
   "instaladores": {}
