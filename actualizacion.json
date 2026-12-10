@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 18,
-  "notas": "Tableros desactivados",
+  "parche": 19,
+  "notas": "IA más liviana en celular",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-18-windows.pck",
-      "bytes": 5325416,
-      "sha256": "e272b08e0e09c2c0ec7212a4a6f8c7622df4d830ac89cfc9b6f94b322349e2e4"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-19-windows.pck",
+      "bytes": 5326104,
+      "sha256": "e7a815ffedbbd0aac63b162819880af4ed97279beccdc11118a14d295e86bdf8"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-18-android.pck",
-      "bytes": 5325416,
-      "sha256": "e272b08e0e09c2c0ec7212a4a6f8c7622df4d830ac89cfc9b6f94b322349e2e4"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-19-android.pck",
+      "bytes": 5326104,
+      "sha256": "e7a815ffedbbd0aac63b162819880af4ed97279beccdc11118a14d295e86bdf8"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-18-linux.pck",
-      "bytes": 5325416,
-      "sha256": "e272b08e0e09c2c0ec7212a4a6f8c7622df4d830ac89cfc9b6f94b322349e2e4"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-19-linux.pck",
+      "bytes": 5326104,
+      "sha256": "e7a815ffedbbd0aac63b162819880af4ed97279beccdc11118a14d295e86bdf8"
     }
   },
   "instaladores": {}
