@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 23,
-  "notas": "Reino salvaje: primeras cartas",
+  "parche": 24,
+  "notas": "8 cartas más de Reino salvaje (en preparación)",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-23-windows.pck",
-      "bytes": 8181932,
-      "sha256": "9e1e8fa15431825b1206e11dac28be75c09cf23d7869c0c9c3f588684462b863"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-24-windows.pck",
+      "bytes": 12098308,
+      "sha256": "75943d537fe34980e705c01428d305d9737d746ac9bacdafd05ee692960f2933"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-23-android.pck",
-      "bytes": 8181932,
-      "sha256": "9e1e8fa15431825b1206e11dac28be75c09cf23d7869c0c9c3f588684462b863"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-24-android.pck",
+      "bytes": 12098308,
+      "sha256": "75943d537fe34980e705c01428d305d9737d746ac9bacdafd05ee692960f2933"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-23-linux.pck",
-      "bytes": 8181932,
-      "sha256": "9e1e8fa15431825b1206e11dac28be75c09cf23d7869c0c9c3f588684462b863"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-24-linux.pck",
+      "bytes": 12098308,
+      "sha256": "75943d537fe34980e705c01428d305d9737d746ac9bacdafd05ee692960f2933"
     }
   },
   "instaladores": {}
