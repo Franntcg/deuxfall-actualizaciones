@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 28,
-  "notas": "La IA Maestro ya no congela la pantalla; informe de cierre con la partida",
+  "parche": 29,
+  "notas": "Arreglado el cierre vs Maestro",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-28-windows.pck",
-      "bytes": 25155332,
-      "sha256": "0b3d89f26899b7841f8e5509bdfd8659e359c4573ce6cf492aed98ffb087c2f9"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-29-windows.pck",
+      "bytes": 25155764,
+      "sha256": "b51a0134cc3b2958e740284fb876cfe20832193bd3abd38447495aef2892e657"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-28-android.pck",
-      "bytes": 25155332,
-      "sha256": "0b3d89f26899b7841f8e5509bdfd8659e359c4573ce6cf492aed98ffb087c2f9"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-29-android.pck",
+      "bytes": 25155764,
+      "sha256": "b51a0134cc3b2958e740284fb876cfe20832193bd3abd38447495aef2892e657"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-28-linux.pck",
-      "bytes": 25155332,
-      "sha256": "0b3d89f26899b7841f8e5509bdfd8659e359c4573ce6cf492aed98ffb087c2f9"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-29-linux.pck",
+      "bytes": 25155764,
+      "sha256": "b51a0134cc3b2958e740284fb876cfe20832193bd3abd38447495aef2892e657"
     }
   },
   "instaladores": {}
