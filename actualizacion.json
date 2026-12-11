@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 27,
-  "notas": "8 héroes de Reino salvaje (en preparación)",
+  "parche": 28,
+  "notas": "La IA Maestro ya no congela la pantalla; informe de cierre con la partida",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-27-windows.pck",
-      "bytes": 25153540,
-      "sha256": "b5532c39f704dc8d04d26face59ee3ad5d544168da63480ef27ecdeb8b84b7d2"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-28-windows.pck",
+      "bytes": 25155332,
+      "sha256": "0b3d89f26899b7841f8e5509bdfd8659e359c4573ce6cf492aed98ffb087c2f9"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-27-android.pck",
-      "bytes": 25153540,
-      "sha256": "b5532c39f704dc8d04d26face59ee3ad5d544168da63480ef27ecdeb8b84b7d2"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-28-android.pck",
+      "bytes": 25155332,
+      "sha256": "0b3d89f26899b7841f8e5509bdfd8659e359c4573ce6cf492aed98ffb087c2f9"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-27-linux.pck",
-      "bytes": 25153540,
-      "sha256": "b5532c39f704dc8d04d26face59ee3ad5d544168da63480ef27ecdeb8b84b7d2"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-28-linux.pck",
+      "bytes": 25155332,
+      "sha256": "0b3d89f26899b7841f8e5509bdfd8659e359c4573ce6cf492aed98ffb087c2f9"
     }
   },
   "instaladores": {}
