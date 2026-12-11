@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 22,
-  "notas": "Buzón, borrar cuentas, Aimira, Lagartín",
+  "parche": 23,
+  "notas": "Reino salvaje: primeras cartas",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-22-windows.pck",
-      "bytes": 5359180,
-      "sha256": "66750333c774f8cc8f8971d311c04eb9aed25453a2c10b109d4c4067d0abf7c7"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-23-windows.pck",
+      "bytes": 8181932,
+      "sha256": "9e1e8fa15431825b1206e11dac28be75c09cf23d7869c0c9c3f588684462b863"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-22-android.pck",
-      "bytes": 5359180,
-      "sha256": "66750333c774f8cc8f8971d311c04eb9aed25453a2c10b109d4c4067d0abf7c7"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-23-android.pck",
+      "bytes": 8181932,
+      "sha256": "9e1e8fa15431825b1206e11dac28be75c09cf23d7869c0c9c3f588684462b863"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-22-linux.pck",
-      "bytes": 5359180,
-      "sha256": "66750333c774f8cc8f8971d311c04eb9aed25453a2c10b109d4c4067d0abf7c7"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-23-linux.pck",
+      "bytes": 8181932,
+      "sha256": "9e1e8fa15431825b1206e11dac28be75c09cf23d7869c0c9c3f588684462b863"
     }
   },
   "instaladores": {}
