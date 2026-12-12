@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 29,
-  "notas": "Arreglado el cierre vs Maestro",
+  "parche": 30,
+  "notas": "Mi colección más ordenada",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-29-windows.pck",
-      "bytes": 25155764,
-      "sha256": "b51a0134cc3b2958e740284fb876cfe20832193bd3abd38447495aef2892e657"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-30-windows.pck",
+      "bytes": 25156180,
+      "sha256": "f7c5ca431edf2a3a6ce79a140501d874fe88985d1953161d68ef66c61d330268"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-29-android.pck",
-      "bytes": 25155764,
-      "sha256": "b51a0134cc3b2958e740284fb876cfe20832193bd3abd38447495aef2892e657"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-30-android.pck",
+      "bytes": 25156180,
+      "sha256": "f7c5ca431edf2a3a6ce79a140501d874fe88985d1953161d68ef66c61d330268"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-29-linux.pck",
-      "bytes": 25155764,
-      "sha256": "b51a0134cc3b2958e740284fb876cfe20832193bd3abd38447495aef2892e657"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-30-linux.pck",
+      "bytes": 25156180,
+      "sha256": "f7c5ca431edf2a3a6ce79a140501d874fe88985d1953161d68ef66c61d330268"
     }
   },
   "instaladores": {}
