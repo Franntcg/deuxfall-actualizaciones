@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 33,
-  "notas": "Seis cartas nuevas para Reino salvaje",
+  "parche": 34,
+  "notas": "Cinco cartas nuevas para Reino salvaje",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-33-windows.pck",
-      "bytes": 33693052,
-      "sha256": "6ae940a7016d3f2baad5d795f040ebd35d0b268447df508df44686e90c86d691"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-34-windows.pck",
+      "bytes": 37061724,
+      "sha256": "b3966cf75d3fdbf5ce4433ee8a02a6b7bd89fdec5766061a816e5f2c3505fa45"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-33-android.pck",
-      "bytes": 33693052,
-      "sha256": "6ae940a7016d3f2baad5d795f040ebd35d0b268447df508df44686e90c86d691"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-34-android.pck",
+      "bytes": 37061724,
+      "sha256": "b3966cf75d3fdbf5ce4433ee8a02a6b7bd89fdec5766061a816e5f2c3505fa45"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-33-linux.pck",
-      "bytes": 33693052,
-      "sha256": "6ae940a7016d3f2baad5d795f040ebd35d0b268447df508df44686e90c86d691"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-34-linux.pck",
+      "bytes": 37061724,
+      "sha256": "b3966cf75d3fdbf5ce4433ee8a02a6b7bd89fdec5766061a816e5f2c3505fa45"
     }
   },
   "instaladores": {}
