@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 32,
-  "notas": "Tótem feralis",
+  "parche": 33,
+  "notas": "Seis cartas nuevas para Reino salvaje",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-32-windows.pck",
-      "bytes": 29548788,
-      "sha256": "78bdd2833c67a24af9648bbed88d8b6e6b8bd420cfbe5cbd6d86b98187c3b7ec"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-33-windows.pck",
+      "bytes": 33693052,
+      "sha256": "6ae940a7016d3f2baad5d795f040ebd35d0b268447df508df44686e90c86d691"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-32-android.pck",
-      "bytes": 29548788,
-      "sha256": "78bdd2833c67a24af9648bbed88d8b6e6b8bd420cfbe5cbd6d86b98187c3b7ec"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-33-android.pck",
+      "bytes": 33693052,
+      "sha256": "6ae940a7016d3f2baad5d795f040ebd35d0b268447df508df44686e90c86d691"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-32-linux.pck",
-      "bytes": 29548788,
-      "sha256": "78bdd2833c67a24af9648bbed88d8b6e6b8bd420cfbe5cbd6d86b98187c3b7ec"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-33-linux.pck",
+      "bytes": 33693052,
+      "sha256": "6ae940a7016d3f2baad5d795f040ebd35d0b268447df508df44686e90c86d691"
     }
   },
   "instaladores": {}
