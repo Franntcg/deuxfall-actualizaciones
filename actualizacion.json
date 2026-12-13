@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 40,
-  "notas": "Personalizar y Logros arreglados",
+  "parche": 41,
+  "notas": "Constructor de mazos renovado",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-40-windows.pck",
-      "bytes": 39628560,
-      "sha256": "39f8266b520b5628e5dd3a0d6e7b7856694921492008c17e32dd838c7ce73064"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-41-windows.pck",
+      "bytes": 39641264,
+      "sha256": "dadfb42c99c48a2a6ac661c2e73aaf6dc2dfe48cc39928012b33d68fde06bc9f"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-40-android.pck",
-      "bytes": 39628560,
-      "sha256": "39f8266b520b5628e5dd3a0d6e7b7856694921492008c17e32dd838c7ce73064"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-41-android.pck",
+      "bytes": 39641264,
+      "sha256": "dadfb42c99c48a2a6ac661c2e73aaf6dc2dfe48cc39928012b33d68fde06bc9f"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-40-linux.pck",
-      "bytes": 39628560,
-      "sha256": "39f8266b520b5628e5dd3a0d6e7b7856694921492008c17e32dd838c7ce73064"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-41-linux.pck",
+      "bytes": 39641264,
+      "sha256": "dadfb42c99c48a2a6ac661c2e73aaf6dc2dfe48cc39928012b33d68fde06bc9f"
     }
   },
   "instaladores": {}
