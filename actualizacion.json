@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 43,
-  "notas": "Pantalla final de partida nueva",
+  "parche": 44,
+  "notas": "Mi colección nueva",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-43-windows.pck",
-      "bytes": 39669332,
-      "sha256": "49abb20f33676b1ad85acdedc70cd0e28280019778aca249680a61e519507c4f"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-44-windows.pck",
+      "bytes": 39674532,
+      "sha256": "af17fde58639ee91062e2ae25fd19b8b870d562408d6ca0c3ed58d080a1d473e"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-43-android.pck",
-      "bytes": 39669332,
-      "sha256": "49abb20f33676b1ad85acdedc70cd0e28280019778aca249680a61e519507c4f"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-44-android.pck",
+      "bytes": 39674532,
+      "sha256": "af17fde58639ee91062e2ae25fd19b8b870d562408d6ca0c3ed58d080a1d473e"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-43-linux.pck",
-      "bytes": 39669332,
-      "sha256": "49abb20f33676b1ad85acdedc70cd0e28280019778aca249680a61e519507c4f"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-44-linux.pck",
+      "bytes": 39674532,
+      "sha256": "af17fde58639ee91062e2ae25fd19b8b870d562408d6ca0c3ed58d080a1d473e"
     }
   },
   "instaladores": {}
