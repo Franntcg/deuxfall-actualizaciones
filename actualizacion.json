@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 51,
-  "notas": "Caja negra en repeticiones",
+  "parche": 52,
+  "notas": "Ficha de jugador que cabe en pantalla",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-51-windows.pck",
-      "bytes": 39767668,
-      "sha256": "13fa696e8f3fa29f6eb950e74ed656041ab41e229d591aa620e3e6df69844e7e"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-52-windows.pck",
+      "bytes": 39768276,
+      "sha256": "e651e77a44131c5a2c7fae69a1e7a5036231f23a99dd2ad5a00a442882b5ca8e"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-51-android.pck",
-      "bytes": 39767668,
-      "sha256": "13fa696e8f3fa29f6eb950e74ed656041ab41e229d591aa620e3e6df69844e7e"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-52-android.pck",
+      "bytes": 39768276,
+      "sha256": "e651e77a44131c5a2c7fae69a1e7a5036231f23a99dd2ad5a00a442882b5ca8e"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-51-linux.pck",
-      "bytes": 39767668,
-      "sha256": "13fa696e8f3fa29f6eb950e74ed656041ab41e229d591aa620e3e6df69844e7e"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-52-linux.pck",
+      "bytes": 39768276,
+      "sha256": "e651e77a44131c5a2c7fae69a1e7a5036231f23a99dd2ad5a00a442882b5ca8e"
     }
   },
   "instaladores": {}
