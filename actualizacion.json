@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 49,
-  "notas": "Mulligan, inicio y login nuevos",
+  "parche": 50,
+  "notas": "Arreglo de repeticiones",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-49-windows.pck",
-      "bytes": 39765396,
-      "sha256": "cb15b4e93c10d372984e37e804a614a40c6d83037127fcbc6a7ad69476e24e76"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-50-windows.pck",
+      "bytes": 39767300,
+      "sha256": "226fb13d97c280f9ad029f215d8066625026cca9ed82d473787fd6ddde5afc5e"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-49-android.pck",
-      "bytes": 39765396,
-      "sha256": "cb15b4e93c10d372984e37e804a614a40c6d83037127fcbc6a7ad69476e24e76"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-50-android.pck",
+      "bytes": 39767300,
+      "sha256": "226fb13d97c280f9ad029f215d8066625026cca9ed82d473787fd6ddde5afc5e"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-49-linux.pck",
-      "bytes": 39765396,
-      "sha256": "cb15b4e93c10d372984e37e804a614a40c6d83037127fcbc6a7ad69476e24e76"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-50-linux.pck",
+      "bytes": 39767300,
+      "sha256": "226fb13d97c280f9ad029f215d8066625026cca9ed82d473787fd6ddde5afc5e"
     }
   },
   "instaladores": {}
