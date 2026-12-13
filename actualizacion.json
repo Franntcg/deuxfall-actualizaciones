@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 46,
-  "notas": "Barra de desplazamiento más gruesa y con espacio",
+  "parche": 47,
+  "notas": "Pantallas nuevas de la partida",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-46-windows.pck",
-      "bytes": 39705016,
-      "sha256": "f963f7300148bea9d77062798e4dc95e902c6949c479ddb4f30cb9f96c490045"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-47-windows.pck",
+      "bytes": 39748664,
+      "sha256": "6dfc4524422ced3408a280e679ae0540fd24e2fdf4d564d176c22ec9b06be8fb"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-46-android.pck",
-      "bytes": 39705016,
-      "sha256": "f963f7300148bea9d77062798e4dc95e902c6949c479ddb4f30cb9f96c490045"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-47-android.pck",
+      "bytes": 39748664,
+      "sha256": "6dfc4524422ced3408a280e679ae0540fd24e2fdf4d564d176c22ec9b06be8fb"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-46-linux.pck",
-      "bytes": 39705016,
-      "sha256": "f963f7300148bea9d77062798e4dc95e902c6949c479ddb4f30cb9f96c490045"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-47-linux.pck",
+      "bytes": 39748664,
+      "sha256": "6dfc4524422ced3408a280e679ae0540fd24e2fdf4d564d176c22ec9b06be8fb"
     }
   },
   "instaladores": {}
