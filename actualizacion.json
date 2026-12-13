@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 48,
-  "notas": "Banner de expansión con marco",
+  "parche": 49,
+  "notas": "Mulligan, inicio y login nuevos",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-48-windows.pck",
-      "bytes": 39749368,
-      "sha256": "c8a3b30dd3dde967b8e5df6d7628f69c03aee6beed9ec3aff7ae4e38c78430a1"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-49-windows.pck",
+      "bytes": 39765396,
+      "sha256": "cb15b4e93c10d372984e37e804a614a40c6d83037127fcbc6a7ad69476e24e76"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-48-android.pck",
-      "bytes": 39749368,
-      "sha256": "c8a3b30dd3dde967b8e5df6d7628f69c03aee6beed9ec3aff7ae4e38c78430a1"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-49-android.pck",
+      "bytes": 39765396,
+      "sha256": "cb15b4e93c10d372984e37e804a614a40c6d83037127fcbc6a7ad69476e24e76"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-48-linux.pck",
-      "bytes": 39749368,
-      "sha256": "c8a3b30dd3dde967b8e5df6d7628f69c03aee6beed9ec3aff7ae4e38c78430a1"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-49-linux.pck",
+      "bytes": 39765396,
+      "sha256": "cb15b4e93c10d372984e37e804a614a40c6d83037127fcbc6a7ad69476e24e76"
     }
   },
   "instaladores": {}
