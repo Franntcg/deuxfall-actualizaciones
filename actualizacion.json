@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 34,
-  "notas": "Cinco cartas nuevas para Reino salvaje",
+  "parche": 35,
+  "notas": "La tienda y la colección ya no vuelven al inicio",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-34-windows.pck",
-      "bytes": 37061724,
-      "sha256": "b3966cf75d3fdbf5ce4433ee8a02a6b7bd89fdec5766061a816e5f2c3505fa45"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-35-windows.pck",
+      "bytes": 37063068,
+      "sha256": "e6897e4b8d6aac05cff2c20270e5aafce3daadecf5f857a35c5b1aa699588de7"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-34-android.pck",
-      "bytes": 37061724,
-      "sha256": "b3966cf75d3fdbf5ce4433ee8a02a6b7bd89fdec5766061a816e5f2c3505fa45"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-35-android.pck",
+      "bytes": 37063068,
+      "sha256": "e6897e4b8d6aac05cff2c20270e5aafce3daadecf5f857a35c5b1aa699588de7"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-34-linux.pck",
-      "bytes": 37061724,
-      "sha256": "b3966cf75d3fdbf5ce4433ee8a02a6b7bd89fdec5766061a816e5f2c3505fa45"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-35-linux.pck",
+      "bytes": 37063068,
+      "sha256": "e6897e4b8d6aac05cff2c20270e5aafce3daadecf5f857a35c5b1aa699588de7"
     }
   },
   "instaladores": {}
