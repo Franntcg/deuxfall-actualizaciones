@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 39,
-  "notas": "Panel de administrador arreglado",
+  "parche": 40,
+  "notas": "Personalizar y Logros arreglados",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-39-windows.pck",
-      "bytes": 39628320,
-      "sha256": "d238e96f58a019e90a3e84e7affa71f690d1a89609999b7007b66fe057ba4854"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-40-windows.pck",
+      "bytes": 39628560,
+      "sha256": "39f8266b520b5628e5dd3a0d6e7b7856694921492008c17e32dd838c7ce73064"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-39-android.pck",
-      "bytes": 39628320,
-      "sha256": "d238e96f58a019e90a3e84e7affa71f690d1a89609999b7007b66fe057ba4854"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-40-android.pck",
+      "bytes": 39628560,
+      "sha256": "39f8266b520b5628e5dd3a0d6e7b7856694921492008c17e32dd838c7ce73064"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-39-linux.pck",
-      "bytes": 39628320,
-      "sha256": "d238e96f58a019e90a3e84e7affa71f690d1a89609999b7007b66fe057ba4854"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-40-linux.pck",
+      "bytes": 39628560,
+      "sha256": "39f8266b520b5628e5dd3a0d6e7b7856694921492008c17e32dd838c7ce73064"
     }
   },
   "instaladores": {}
