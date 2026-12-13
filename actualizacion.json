@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 44,
-  "notas": "Mi colección nueva",
+  "parche": 45,
+  "notas": "Pantallas nuevas: Jugar online, Misiones, Buzón y Amigos",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-44-windows.pck",
-      "bytes": 39674532,
-      "sha256": "af17fde58639ee91062e2ae25fd19b8b870d562408d6ca0c3ed58d080a1d473e"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-45-windows.pck",
+      "bytes": 39697252,
+      "sha256": "2c0bd1dcb418752a28d7236a43d1a243305aa1ae1a1affa9e2b3dc74c2f5e953"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-44-android.pck",
-      "bytes": 39674532,
-      "sha256": "af17fde58639ee91062e2ae25fd19b8b870d562408d6ca0c3ed58d080a1d473e"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-45-android.pck",
+      "bytes": 39697252,
+      "sha256": "2c0bd1dcb418752a28d7236a43d1a243305aa1ae1a1affa9e2b3dc74c2f5e953"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-44-linux.pck",
-      "bytes": 39674532,
-      "sha256": "af17fde58639ee91062e2ae25fd19b8b870d562408d6ca0c3ed58d080a1d473e"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-45-linux.pck",
+      "bytes": 39697252,
+      "sha256": "2c0bd1dcb418752a28d7236a43d1a243305aa1ae1a1affa9e2b3dc74c2f5e953"
     }
   },
   "instaladores": {}
