@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 37,
-  "notas": "Menú principal nuevo",
+  "parche": 38,
+  "notas": "Ajustes y Perfil renovados, historial con detalle",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-37-windows.pck",
-      "bytes": 39607200,
-      "sha256": "3b37a0ca64458244d11ea763ab92709a1c4de6605f31808a7921f7b4706f2078"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-38-windows.pck",
+      "bytes": 39628336,
+      "sha256": "f94a800f5c29633cb61f7420edfc209cbc8fb79bd379bca3704b050ab1ebf235"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-37-android.pck",
-      "bytes": 39607200,
-      "sha256": "3b37a0ca64458244d11ea763ab92709a1c4de6605f31808a7921f7b4706f2078"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-38-android.pck",
+      "bytes": 39628336,
+      "sha256": "f94a800f5c29633cb61f7420edfc209cbc8fb79bd379bca3704b050ab1ebf235"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-37-linux.pck",
-      "bytes": 39607200,
-      "sha256": "3b37a0ca64458244d11ea763ab92709a1c4de6605f31808a7921f7b4706f2078"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-38-linux.pck",
+      "bytes": 39628336,
+      "sha256": "f94a800f5c29633cb61f7420edfc209cbc8fb79bd379bca3704b050ab1ebf235"
     }
   },
   "instaladores": {}
