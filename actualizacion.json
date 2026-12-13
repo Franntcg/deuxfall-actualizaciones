@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 35,
-  "notas": "La tienda y la colección ya no vuelven al inicio",
+  "parche": 36,
+  "notas": "Mesa nueva y fondos nuevos",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-35-windows.pck",
-      "bytes": 37063068,
-      "sha256": "e6897e4b8d6aac05cff2c20270e5aafce3daadecf5f857a35c5b1aa699588de7"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-36-windows.pck",
+      "bytes": 39600144,
+      "sha256": "98f2e61c712420c541e208a954e6285bc81c10951bfe7fed38006afa1ecd7f7e"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-35-android.pck",
-      "bytes": 37063068,
-      "sha256": "e6897e4b8d6aac05cff2c20270e5aafce3daadecf5f857a35c5b1aa699588de7"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-36-android.pck",
+      "bytes": 39600144,
+      "sha256": "98f2e61c712420c541e208a954e6285bc81c10951bfe7fed38006afa1ecd7f7e"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-35-linux.pck",
-      "bytes": 37063068,
-      "sha256": "e6897e4b8d6aac05cff2c20270e5aafce3daadecf5f857a35c5b1aa699588de7"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-36-linux.pck",
+      "bytes": 39600144,
+      "sha256": "98f2e61c712420c541e208a954e6285bc81c10951bfe7fed38006afa1ecd7f7e"
     }
   },
   "instaladores": {}
