@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 52,
-  "notas": "Ficha de jugador que cabe en pantalla",
+  "parche": 53,
+  "notas": "6 cartas de Reino salvaje",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-52-windows.pck",
-      "bytes": 39768276,
-      "sha256": "e651e77a44131c5a2c7fae69a1e7a5036231f23a99dd2ad5a00a442882b5ca8e"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-53-windows.pck",
+      "bytes": 43822652,
+      "sha256": "f3b9bdc52033527e2fa2b83a34264c8a406ab97751e656706df977df856f5295"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-52-android.pck",
-      "bytes": 39768276,
-      "sha256": "e651e77a44131c5a2c7fae69a1e7a5036231f23a99dd2ad5a00a442882b5ca8e"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-53-android.pck",
+      "bytes": 43822652,
+      "sha256": "f3b9bdc52033527e2fa2b83a34264c8a406ab97751e656706df977df856f5295"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-52-linux.pck",
-      "bytes": 39768276,
-      "sha256": "e651e77a44131c5a2c7fae69a1e7a5036231f23a99dd2ad5a00a442882b5ca8e"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-53-linux.pck",
+      "bytes": 43822652,
+      "sha256": "f3b9bdc52033527e2fa2b83a34264c8a406ab97751e656706df977df856f5295"
     }
   },
   "instaladores": {}
