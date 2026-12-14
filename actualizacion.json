@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 55,
-  "notas": "Willian, el mercenario, ahora cuenta como Humano.",
+  "parche": 56,
+  "notas": "¡Llega Reino salvaje!",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-55-windows.pck",
-      "bytes": 43823980,
-      "sha256": "8e47be39cd9d5e0267b0d7ad61799f40f772caaedc064ab05388a45b177029fe"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-56-windows.pck",
+      "bytes": 43824556,
+      "sha256": "4b3e0c7c562259bac9c290f62db2687235191f596aad7bee4a597d766d2c63e2"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-55-android.pck",
-      "bytes": 43823980,
-      "sha256": "8e47be39cd9d5e0267b0d7ad61799f40f772caaedc064ab05388a45b177029fe"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-56-android.pck",
+      "bytes": 43824556,
+      "sha256": "4b3e0c7c562259bac9c290f62db2687235191f596aad7bee4a597d766d2c63e2"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-55-linux.pck",
-      "bytes": 43823980,
-      "sha256": "8e47be39cd9d5e0267b0d7ad61799f40f772caaedc064ab05388a45b177029fe"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-56-linux.pck",
+      "bytes": 43824556,
+      "sha256": "4b3e0c7c562259bac9c290f62db2687235191f596aad7bee4a597d766d2c63e2"
     }
   },
   "instaladores": {}
