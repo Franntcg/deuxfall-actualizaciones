@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 61,
-  "notas": "Primate rabioso corregido",
+  "parche": 62,
+  "notas": "8 cartas nuevas de Voluntad Dracónica",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-61-windows.pck",
-      "bytes": 45663956,
-      "sha256": "7b66443366b80a533e13539c552a7a6983105e36970dc619bc2252d7494250bc"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-62-windows.pck",
+      "bytes": 50979572,
+      "sha256": "f2964b0bc95a758984d04ce85f5efb499326f6ae4a19908c62eb5bb3cceb5e4d"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-61-android.pck",
-      "bytes": 45663956,
-      "sha256": "7b66443366b80a533e13539c552a7a6983105e36970dc619bc2252d7494250bc"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-62-android.pck",
+      "bytes": 50979572,
+      "sha256": "f2964b0bc95a758984d04ce85f5efb499326f6ae4a19908c62eb5bb3cceb5e4d"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-61-linux.pck",
-      "bytes": 45663956,
-      "sha256": "7b66443366b80a533e13539c552a7a6983105e36970dc619bc2252d7494250bc"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-62-linux.pck",
+      "bytes": 50979572,
+      "sha256": "f2964b0bc95a758984d04ce85f5efb499326f6ae4a19908c62eb5bb3cceb5e4d"
     }
   },
   "instaladores": {}
