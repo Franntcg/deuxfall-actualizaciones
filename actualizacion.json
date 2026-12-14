@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 58,
-  "notas": "Wukong crea su ficha aunque muera",
+  "parche": 59,
+  "notas": "Balance de Reino salvaje",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-58-windows.pck",
-      "bytes": 43825196,
-      "sha256": "a23bfd3a0afa2c39293171905532a3ef7e8a43fec6d089fb00c85f9fb6acc5b3"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-59-windows.pck",
+      "bytes": 44020940,
+      "sha256": "a5f6f4fe5853faaeff75d03a226d8eb3c55f41bf78bd0ab5e081461995d94452"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-58-android.pck",
-      "bytes": 43825196,
-      "sha256": "a23bfd3a0afa2c39293171905532a3ef7e8a43fec6d089fb00c85f9fb6acc5b3"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-59-android.pck",
+      "bytes": 44020940,
+      "sha256": "a5f6f4fe5853faaeff75d03a226d8eb3c55f41bf78bd0ab5e081461995d94452"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-58-linux.pck",
-      "bytes": 43825196,
-      "sha256": "a23bfd3a0afa2c39293171905532a3ef7e8a43fec6d089fb00c85f9fb6acc5b3"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-59-linux.pck",
+      "bytes": 44020940,
+      "sha256": "a5f6f4fe5853faaeff75d03a226d8eb3c55f41bf78bd0ab5e081461995d94452"
     }
   },
   "instaladores": {}
