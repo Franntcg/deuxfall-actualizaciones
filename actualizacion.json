@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 54,
-  "notas": "Enfermera y Hueso reliquia corregidos",
+  "parche": 55,
+  "notas": "Willian, el mercenario, ahora cuenta como Humano.",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-54-windows.pck",
-      "bytes": 43823772,
-      "sha256": "524891cc4f7d9bf8e0518afada00de3caa1c113b2bd5c7bbeac68e497eb3ecdd"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-55-windows.pck",
+      "bytes": 43823980,
+      "sha256": "8e47be39cd9d5e0267b0d7ad61799f40f772caaedc064ab05388a45b177029fe"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-54-android.pck",
-      "bytes": 43823772,
-      "sha256": "524891cc4f7d9bf8e0518afada00de3caa1c113b2bd5c7bbeac68e497eb3ecdd"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-55-android.pck",
+      "bytes": 43823980,
+      "sha256": "8e47be39cd9d5e0267b0d7ad61799f40f772caaedc064ab05388a45b177029fe"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-54-linux.pck",
-      "bytes": 43823772,
-      "sha256": "524891cc4f7d9bf8e0518afada00de3caa1c113b2bd5c7bbeac68e497eb3ecdd"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-55-linux.pck",
+      "bytes": 43823980,
+      "sha256": "8e47be39cd9d5e0267b0d7ad61799f40f772caaedc064ab05388a45b177029fe"
     }
   },
   "instaladores": {}
