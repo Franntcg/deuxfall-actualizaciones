@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 53,
-  "notas": "6 cartas de Reino salvaje",
+  "parche": 54,
+  "notas": "Enfermera y Hueso reliquia corregidos",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-53-windows.pck",
-      "bytes": 43822652,
-      "sha256": "f3b9bdc52033527e2fa2b83a34264c8a406ab97751e656706df977df856f5295"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-54-windows.pck",
+      "bytes": 43823772,
+      "sha256": "524891cc4f7d9bf8e0518afada00de3caa1c113b2bd5c7bbeac68e497eb3ecdd"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-53-android.pck",
-      "bytes": 43822652,
-      "sha256": "f3b9bdc52033527e2fa2b83a34264c8a406ab97751e656706df977df856f5295"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-54-android.pck",
+      "bytes": 43823772,
+      "sha256": "524891cc4f7d9bf8e0518afada00de3caa1c113b2bd5c7bbeac68e497eb3ecdd"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-53-linux.pck",
-      "bytes": 43822652,
-      "sha256": "f3b9bdc52033527e2fa2b83a34264c8a406ab97751e656706df977df856f5295"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-54-linux.pck",
+      "bytes": 43823772,
+      "sha256": "524891cc4f7d9bf8e0518afada00de3caa1c113b2bd5c7bbeac68e497eb3ecdd"
     }
   },
   "instaladores": {}
