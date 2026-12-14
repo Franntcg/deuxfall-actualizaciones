@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 59,
-  "notas": "Balance de Reino salvaje",
+  "parche": 60,
+  "notas": "Cartas nuevas y balance de Reino salvaje",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-59-windows.pck",
-      "bytes": 44020940,
-      "sha256": "a5f6f4fe5853faaeff75d03a226d8eb3c55f41bf78bd0ab5e081461995d94452"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-60-windows.pck",
+      "bytes": 45643924,
+      "sha256": "7c31dbdeba97b300b9bd7018851cb95fee4975d79224136b89064e6d0063dca5"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-59-android.pck",
-      "bytes": 44020940,
-      "sha256": "a5f6f4fe5853faaeff75d03a226d8eb3c55f41bf78bd0ab5e081461995d94452"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-60-android.pck",
+      "bytes": 45643924,
+      "sha256": "7c31dbdeba97b300b9bd7018851cb95fee4975d79224136b89064e6d0063dca5"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-59-linux.pck",
-      "bytes": 44020940,
-      "sha256": "a5f6f4fe5853faaeff75d03a226d8eb3c55f41bf78bd0ab5e081461995d94452"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-60-linux.pck",
+      "bytes": 45643924,
+      "sha256": "7c31dbdeba97b300b9bd7018851cb95fee4975d79224136b89064e6d0063dca5"
     }
   },
   "instaladores": {}
