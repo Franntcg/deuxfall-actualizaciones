@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 57,
-  "notas": "Filtro Feralis y editor de mazos arreglado",
+  "parche": 58,
+  "notas": "Wukong crea su ficha aunque muera",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-57-windows.pck",
-      "bytes": 43824924,
-      "sha256": "7ce5c3ffecdf53275a06e54c075b5e521bc85c6b64ffdfb13f17ceb0a6ccdb9c"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-58-windows.pck",
+      "bytes": 43825196,
+      "sha256": "a23bfd3a0afa2c39293171905532a3ef7e8a43fec6d089fb00c85f9fb6acc5b3"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-57-android.pck",
-      "bytes": 43824924,
-      "sha256": "7ce5c3ffecdf53275a06e54c075b5e521bc85c6b64ffdfb13f17ceb0a6ccdb9c"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-58-android.pck",
+      "bytes": 43825196,
+      "sha256": "a23bfd3a0afa2c39293171905532a3ef7e8a43fec6d089fb00c85f9fb6acc5b3"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-57-linux.pck",
-      "bytes": 43824924,
-      "sha256": "7ce5c3ffecdf53275a06e54c075b5e521bc85c6b64ffdfb13f17ceb0a6ccdb9c"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-58-linux.pck",
+      "bytes": 43825196,
+      "sha256": "a23bfd3a0afa2c39293171905532a3ef7e8a43fec6d089fb00c85f9fb6acc5b3"
     }
   },
   "instaladores": {}
