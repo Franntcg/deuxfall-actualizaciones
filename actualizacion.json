@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 69,
-  "notas": "Botones encendidos",
+  "parche": 70,
+  "notas": "Buscador de regalos y banner de eventos",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-69-windows.pck",
-      "bytes": 92781440,
-      "sha256": "ea3b618289ce72dfeb62278d34dce290a50ae2972d13b16ffc299d6c72c1381c"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-70-windows.pck",
+      "bytes": 92789608,
+      "sha256": "9eea1c421926f0c920fdcb311c31abdb58432e2b50a8d0b2e52d42585c164c0a"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-69-android.pck",
-      "bytes": 92781440,
-      "sha256": "ea3b618289ce72dfeb62278d34dce290a50ae2972d13b16ffc299d6c72c1381c"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-70-android.pck",
+      "bytes": 92789608,
+      "sha256": "9eea1c421926f0c920fdcb311c31abdb58432e2b50a8d0b2e52d42585c164c0a"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-69-linux.pck",
-      "bytes": 92781440,
-      "sha256": "ea3b618289ce72dfeb62278d34dce290a50ae2972d13b16ffc299d6c72c1381c"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-70-linux.pck",
+      "bytes": 92789608,
+      "sha256": "9eea1c421926f0c920fdcb311c31abdb58432e2b50a8d0b2e52d42585c164c0a"
     }
   },
   "instaladores": {}
