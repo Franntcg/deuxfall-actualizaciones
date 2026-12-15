@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 74,
-  "notas": "Ficha de jugador y diálogos con estilo nuevo",
+  "parche": 75,
+  "notas": "Logros, personalizar y repeticiones con estilo nuevo",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-74-windows.pck",
-      "bytes": 92849240,
-      "sha256": "e082aa2cf819eb93ed91af1c79abddf77caa1586d1e7abea65788536f0322aac"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-75-windows.pck",
+      "bytes": 92861160,
+      "sha256": "be2a1902a49df39b782bd9e5566fb67d1c33490bfd86ccacdc8c9e2d3f9bbcd2"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-74-android.pck",
-      "bytes": 92849240,
-      "sha256": "e082aa2cf819eb93ed91af1c79abddf77caa1586d1e7abea65788536f0322aac"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-75-android.pck",
+      "bytes": 92861160,
+      "sha256": "be2a1902a49df39b782bd9e5566fb67d1c33490bfd86ccacdc8c9e2d3f9bbcd2"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-74-linux.pck",
-      "bytes": 92849240,
-      "sha256": "e082aa2cf819eb93ed91af1c79abddf77caa1586d1e7abea65788536f0322aac"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-75-linux.pck",
+      "bytes": 92861160,
+      "sha256": "be2a1902a49df39b782bd9e5566fb67d1c33490bfd86ccacdc8c9e2d3f9bbcd2"
     }
   },
   "instaladores": {}
