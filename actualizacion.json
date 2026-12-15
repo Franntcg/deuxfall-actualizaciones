@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 72,
-  "notas": "Práctica y duelo amistoso con estilo nuevo",
+  "parche": 73,
+  "notas": "Galería y ver mazo con estilo nuevo",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-72-windows.pck",
-      "bytes": 92820652,
-      "sha256": "1e52388286c696a7c86a705877cd90e1112ad444ebef733b8e50041a936cc3f0"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-73-windows.pck",
+      "bytes": 92843560,
+      "sha256": "efed44abe42941e3faa975649412fa78ea80e842beab9828b6f408179b19f6d6"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-72-android.pck",
-      "bytes": 92820652,
-      "sha256": "1e52388286c696a7c86a705877cd90e1112ad444ebef733b8e50041a936cc3f0"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-73-android.pck",
+      "bytes": 92843560,
+      "sha256": "efed44abe42941e3faa975649412fa78ea80e842beab9828b6f408179b19f6d6"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-72-linux.pck",
-      "bytes": 92820652,
-      "sha256": "1e52388286c696a7c86a705877cd90e1112ad444ebef733b8e50041a936cc3f0"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-73-linux.pck",
+      "bytes": 92843560,
+      "sha256": "efed44abe42941e3faa975649412fa78ea80e842beab9828b6f408179b19f6d6"
     }
   },
   "instaladores": {}
