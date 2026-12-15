@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 66,
-  "notas": "Regalar full arts",
+  "parche": 67,
+  "notas": "Rediseño de Vuldranos",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-66-windows.pck",
-      "bytes": 76593816,
-      "sha256": "1b2fefd835b15c76db5032c30ebeaf5ed426257a934d6f318e8ec78c9c608b0c"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-67-windows.pck",
+      "bytes": 84040368,
+      "sha256": "a9bbcc50c9f801d90cbd7a2451ba49d24e24fea707778006498374fe2ec57ecc"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-66-android.pck",
-      "bytes": 76593816,
-      "sha256": "1b2fefd835b15c76db5032c30ebeaf5ed426257a934d6f318e8ec78c9c608b0c"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-67-android.pck",
+      "bytes": 84040368,
+      "sha256": "a9bbcc50c9f801d90cbd7a2451ba49d24e24fea707778006498374fe2ec57ecc"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-66-linux.pck",
-      "bytes": 76593816,
-      "sha256": "1b2fefd835b15c76db5032c30ebeaf5ed426257a934d6f318e8ec78c9c608b0c"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-67-linux.pck",
+      "bytes": 84040368,
+      "sha256": "a9bbcc50c9f801d90cbd7a2451ba49d24e24fea707778006498374fe2ec57ecc"
     }
   },
   "instaladores": {}
