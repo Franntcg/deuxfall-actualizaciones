@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 63,
-  "notas": "Full arts y rediseño de Espadas Humanas",
+  "parche": 64,
+  "notas": "Rediseño de Espadas Humanas y 3 full arts",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-63-windows.pck",
-      "bytes": 66618660,
-      "sha256": "a00f6172e2c5d580e392ed9b1ea8c1ace0699e85623649a3ac60d79412197535"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-64-windows.pck",
+      "bytes": 76596088,
+      "sha256": "db5ca48b0f9c3b28909951726de59d05910ba6df5ce08db60d2697041c4d7fcf"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-63-android.pck",
-      "bytes": 66618660,
-      "sha256": "a00f6172e2c5d580e392ed9b1ea8c1ace0699e85623649a3ac60d79412197535"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-64-android.pck",
+      "bytes": 76596088,
+      "sha256": "db5ca48b0f9c3b28909951726de59d05910ba6df5ce08db60d2697041c4d7fcf"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-63-linux.pck",
-      "bytes": 66618660,
-      "sha256": "a00f6172e2c5d580e392ed9b1ea8c1ace0699e85623649a3ac60d79412197535"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-64-linux.pck",
+      "bytes": 76596088,
+      "sha256": "db5ca48b0f9c3b28909951726de59d05910ba6df5ce08db60d2697041c4d7fcf"
     }
   },
   "instaladores": {}
