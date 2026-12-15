@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 73,
-  "notas": "Galería y ver mazo con estilo nuevo",
+  "parche": 74,
+  "notas": "Ficha de jugador y diálogos con estilo nuevo",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-73-windows.pck",
-      "bytes": 92843560,
-      "sha256": "efed44abe42941e3faa975649412fa78ea80e842beab9828b6f408179b19f6d6"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-74-windows.pck",
+      "bytes": 92849240,
+      "sha256": "e082aa2cf819eb93ed91af1c79abddf77caa1586d1e7abea65788536f0322aac"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-73-android.pck",
-      "bytes": 92843560,
-      "sha256": "efed44abe42941e3faa975649412fa78ea80e842beab9828b6f408179b19f6d6"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-74-android.pck",
+      "bytes": 92849240,
+      "sha256": "e082aa2cf819eb93ed91af1c79abddf77caa1586d1e7abea65788536f0322aac"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-73-linux.pck",
-      "bytes": 92843560,
-      "sha256": "efed44abe42941e3faa975649412fa78ea80e842beab9828b6f408179b19f6d6"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-74-linux.pck",
+      "bytes": 92849240,
+      "sha256": "e082aa2cf819eb93ed91af1c79abddf77caa1586d1e7abea65788536f0322aac"
     }
   },
   "instaladores": {}
