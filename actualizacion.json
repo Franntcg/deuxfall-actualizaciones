@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 70,
-  "notas": "Buscador de regalos y banner de eventos",
+  "parche": 71,
+  "notas": "Bienvenida, lecciones y mazos con estilo nuevo",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-70-windows.pck",
-      "bytes": 92789608,
-      "sha256": "9eea1c421926f0c920fdcb311c31abdb58432e2b50a8d0b2e52d42585c164c0a"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-71-windows.pck",
+      "bytes": 92810236,
+      "sha256": "1d8ceb4396d27592a0ac35879e7ad611e12a1a911c9f28d707beabb1455ae23d"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-70-android.pck",
-      "bytes": 92789608,
-      "sha256": "9eea1c421926f0c920fdcb311c31abdb58432e2b50a8d0b2e52d42585c164c0a"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-71-android.pck",
+      "bytes": 92810236,
+      "sha256": "1d8ceb4396d27592a0ac35879e7ad611e12a1a911c9f28d707beabb1455ae23d"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-70-linux.pck",
-      "bytes": 92789608,
-      "sha256": "9eea1c421926f0c920fdcb311c31abdb58432e2b50a8d0b2e52d42585c164c0a"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-71-linux.pck",
+      "bytes": 92810236,
+      "sha256": "1d8ceb4396d27592a0ac35879e7ad611e12a1a911c9f28d707beabb1455ae23d"
     }
   },
   "instaladores": {}
