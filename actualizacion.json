@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 65,
-  "notas": "Full art por mazo",
+  "parche": 66,
+  "notas": "Regalar full arts",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-65-windows.pck",
-      "bytes": 76592152,
-      "sha256": "d5aaff85b9a9514c63a261b8723c5da8a539bb0cee5925d7ccc47514839c7c86"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-66-windows.pck",
+      "bytes": 76593816,
+      "sha256": "1b2fefd835b15c76db5032c30ebeaf5ed426257a934d6f318e8ec78c9c608b0c"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-65-android.pck",
-      "bytes": 76592152,
-      "sha256": "d5aaff85b9a9514c63a261b8723c5da8a539bb0cee5925d7ccc47514839c7c86"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-66-android.pck",
+      "bytes": 76593816,
+      "sha256": "1b2fefd835b15c76db5032c30ebeaf5ed426257a934d6f318e8ec78c9c608b0c"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-65-linux.pck",
-      "bytes": 76592152,
-      "sha256": "d5aaff85b9a9514c63a261b8723c5da8a539bb0cee5925d7ccc47514839c7c86"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-66-linux.pck",
+      "bytes": 76593816,
+      "sha256": "1b2fefd835b15c76db5032c30ebeaf5ed426257a934d6f318e8ec78c9c608b0c"
     }
   },
   "instaladores": {}
