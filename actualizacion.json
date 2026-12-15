@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 68,
-  "notas": "Rediseño de Vuldranos 2",
+  "parche": 69,
+  "notas": "Botones encendidos",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-68-windows.pck",
-      "bytes": 92745880,
-      "sha256": "a5aaeabe7efb85f60ffc2527d9c7a9fe66d5f67cb773a57b25fe4acc20cb43e5"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-69-windows.pck",
+      "bytes": 92781440,
+      "sha256": "ea3b618289ce72dfeb62278d34dce290a50ae2972d13b16ffc299d6c72c1381c"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-68-android.pck",
-      "bytes": 92745880,
-      "sha256": "a5aaeabe7efb85f60ffc2527d9c7a9fe66d5f67cb773a57b25fe4acc20cb43e5"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-69-android.pck",
+      "bytes": 92781440,
+      "sha256": "ea3b618289ce72dfeb62278d34dce290a50ae2972d13b16ffc299d6c72c1381c"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-68-linux.pck",
-      "bytes": 92745880,
-      "sha256": "a5aaeabe7efb85f60ffc2527d9c7a9fe66d5f67cb773a57b25fe4acc20cb43e5"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-69-linux.pck",
+      "bytes": 92781440,
+      "sha256": "ea3b618289ce72dfeb62278d34dce290a50ae2972d13b16ffc299d6c72c1381c"
     }
   },
   "instaladores": {}
