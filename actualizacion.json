@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 76,
-  "notas": "Sobres sin abrir y costo de Levoel",
+  "parche": 77,
+  "notas": "Informe de cierre con más datos",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-76-windows.pck",
-      "bytes": 92864628,
-      "sha256": "37b68846d041cd39792a712768388d2a796fe0e744ec115680981ee40943c609"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-77-windows.pck",
+      "bytes": 92865380,
+      "sha256": "3b88f53be91aa576fb67322c4f68f3a5f0572ad86efc489c08c6847c4c8dcfaf"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-76-android.pck",
-      "bytes": 92864628,
-      "sha256": "37b68846d041cd39792a712768388d2a796fe0e744ec115680981ee40943c609"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-77-android.pck",
+      "bytes": 92865380,
+      "sha256": "3b88f53be91aa576fb67322c4f68f3a5f0572ad86efc489c08c6847c4c8dcfaf"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-76-linux.pck",
-      "bytes": 92864628,
-      "sha256": "37b68846d041cd39792a712768388d2a796fe0e744ec115680981ee40943c609"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-77-linux.pck",
+      "bytes": 92865380,
+      "sha256": "3b88f53be91aa576fb67322c4f68f3a5f0572ad86efc489c08c6847c4c8dcfaf"
     }
   },
   "instaladores": {}
