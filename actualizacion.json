@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 90,
-  "notas": "7 cartas nuevas de Profundidades oscuras y la moneda",
+  "parche": 91,
+  "notas": "7 cartas nuevas más de Profundidades oscuras",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-90-windows.pck",
-      "bytes": 75914888,
-      "sha256": "a774cd5c1f610207082d7b05e1b6e5582d747c9595b81cbf9414756e89a55c1b"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-91-windows.pck",
+      "bytes": 77366304,
+      "sha256": "e6fb34f7c952c49e87a1c36eb21f55252109839c3b6825ba9972539c586093d1"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-90-android.pck",
-      "bytes": 75914888,
-      "sha256": "a774cd5c1f610207082d7b05e1b6e5582d747c9595b81cbf9414756e89a55c1b"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-91-android.pck",
+      "bytes": 77366304,
+      "sha256": "e6fb34f7c952c49e87a1c36eb21f55252109839c3b6825ba9972539c586093d1"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-90-linux.pck",
-      "bytes": 75914888,
-      "sha256": "a774cd5c1f610207082d7b05e1b6e5582d747c9595b81cbf9414756e89a55c1b"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-91-linux.pck",
+      "bytes": 77366304,
+      "sha256": "e6fb34f7c952c49e87a1c36eb21f55252109839c3b6825ba9972539c586093d1"
     }
   },
   "instaladores": {}
