@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 87,
-  "notas": "Tanda 6 de cartas y cartas Rápidas en tu turno",
+  "parche": 88,
+  "notas": "9 cartas nuevas de Plumas de guerra",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-87-windows.pck",
-      "bytes": 72965192,
-      "sha256": "e7d5e0863ef9552a4908bb41aff750a981d67a0fdaae0ea13180387ef3c314e6"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-88-windows.pck",
+      "bytes": 74405988,
+      "sha256": "88ff07919f1c5da636672825faef0b5f6ff0cb548ca0c2f09a48a24320f8d4d8"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-87-android.pck",
-      "bytes": 72965192,
-      "sha256": "e7d5e0863ef9552a4908bb41aff750a981d67a0fdaae0ea13180387ef3c314e6"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-88-android.pck",
+      "bytes": 74405988,
+      "sha256": "88ff07919f1c5da636672825faef0b5f6ff0cb548ca0c2f09a48a24320f8d4d8"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-87-linux.pck",
-      "bytes": 72965192,
-      "sha256": "e7d5e0863ef9552a4908bb41aff750a981d67a0fdaae0ea13180387ef3c314e6"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-88-linux.pck",
+      "bytes": 74405988,
+      "sha256": "88ff07919f1c5da636672825faef0b5f6ff0cb548ca0c2f09a48a24320f8d4d8"
     }
   },
   "instaladores": {}
