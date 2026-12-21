@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 79,
-  "notas": "Caja negra detallada y arreglos del final de partida",
+  "parche": 80,
+  "notas": "Limpieza y piloto automático",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-79-windows.pck",
-      "bytes": 100548312,
-      "sha256": "2eea615f41b8f5ae39ed593e62923384b7bd2763b23d53b59df136deb71a49c8"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-80-windows.pck",
+      "bytes": 100554192,
+      "sha256": "8e926f1748718f6c4c776dc9c0a918376c652e16ecaae25ceed51d96cd204dab"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-79-android.pck",
-      "bytes": 100548312,
-      "sha256": "2eea615f41b8f5ae39ed593e62923384b7bd2763b23d53b59df136deb71a49c8"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-80-android.pck",
+      "bytes": 100554192,
+      "sha256": "8e926f1748718f6c4c776dc9c0a918376c652e16ecaae25ceed51d96cd204dab"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-79-linux.pck",
-      "bytes": 100548312,
-      "sha256": "2eea615f41b8f5ae39ed593e62923384b7bd2763b23d53b59df136deb71a49c8"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-80-linux.pck",
+      "bytes": 100554192,
+      "sha256": "8e926f1748718f6c4c776dc9c0a918376c652e16ecaae25ceed51d96cd204dab"
     }
   },
   "instaladores": {}
