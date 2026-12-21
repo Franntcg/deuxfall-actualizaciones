@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 77,
-  "notas": "Informe de cierre con más datos",
+  "parche": 78,
+  "notas": "IA más liviana y miniaturas de cartas",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-77-windows.pck",
-      "bytes": 92865380,
-      "sha256": "3b88f53be91aa576fb67322c4f68f3a5f0572ad86efc489c08c6847c4c8dcfaf"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-78-windows.pck",
+      "bytes": 100546920,
+      "sha256": "3b4516bac081039d687c8066581bec2bd3570e325924b8ef5d55cf23a17397f2"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-77-android.pck",
-      "bytes": 92865380,
-      "sha256": "3b88f53be91aa576fb67322c4f68f3a5f0572ad86efc489c08c6847c4c8dcfaf"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-78-android.pck",
+      "bytes": 100546920,
+      "sha256": "3b4516bac081039d687c8066581bec2bd3570e325924b8ef5d55cf23a17397f2"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-77-linux.pck",
-      "bytes": 92865380,
-      "sha256": "3b88f53be91aa576fb67322c4f68f3a5f0572ad86efc489c08c6847c4c8dcfaf"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-78-linux.pck",
+      "bytes": 100546920,
+      "sha256": "3b4516bac081039d687c8066581bec2bd3570e325924b8ef5d55cf23a17397f2"
     }
   },
   "instaladores": {}
