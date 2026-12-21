@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 80,
-  "notas": "Limpieza y piloto automático",
+  "parche": 81,
+  "notas": "Galería unida a Mi colección",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-80-windows.pck",
-      "bytes": 100554192,
-      "sha256": "8e926f1748718f6c4c776dc9c0a918376c652e16ecaae25ceed51d96cd204dab"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-81-windows.pck",
+      "bytes": 100541716,
+      "sha256": "21f82a876606dd25b50482d560c13e692b5fa2fabed10e28455c4adf61283d30"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-80-android.pck",
-      "bytes": 100554192,
-      "sha256": "8e926f1748718f6c4c776dc9c0a918376c652e16ecaae25ceed51d96cd204dab"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-81-android.pck",
+      "bytes": 100541716,
+      "sha256": "21f82a876606dd25b50482d560c13e692b5fa2fabed10e28455c4adf61283d30"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-80-linux.pck",
-      "bytes": 100554192,
-      "sha256": "8e926f1748718f6c4c776dc9c0a918376c652e16ecaae25ceed51d96cd204dab"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-81-linux.pck",
+      "bytes": 100541716,
+      "sha256": "21f82a876606dd25b50482d560c13e692b5fa2fabed10e28455c4adf61283d30"
     }
   },
   "instaladores": {}
