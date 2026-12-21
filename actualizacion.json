@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 89,
-  "notas": "Vigilante de los cielos ahora es Volador iniciado",
+  "parche": 90,
+  "notas": "7 cartas nuevas de Profundidades oscuras y la moneda",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-89-windows.pck",
-      "bytes": 74408916,
-      "sha256": "5c774c230e154bfb5bf5425ef25d0093767c78f16f8483de5f8e34e87625cdcf"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-90-windows.pck",
+      "bytes": 75914888,
+      "sha256": "a774cd5c1f610207082d7b05e1b6e5582d747c9595b81cbf9414756e89a55c1b"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-89-android.pck",
-      "bytes": 74408916,
-      "sha256": "5c774c230e154bfb5bf5425ef25d0093767c78f16f8483de5f8e34e87625cdcf"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-90-android.pck",
+      "bytes": 75914888,
+      "sha256": "a774cd5c1f610207082d7b05e1b6e5582d747c9595b81cbf9414756e89a55c1b"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-89-linux.pck",
-      "bytes": 74408916,
-      "sha256": "5c774c230e154bfb5bf5425ef25d0093767c78f16f8483de5f8e34e87625cdcf"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-90-linux.pck",
+      "bytes": 75914888,
+      "sha256": "a774cd5c1f610207082d7b05e1b6e5582d747c9595b81cbf9414756e89a55c1b"
     }
   },
   "instaladores": {}
