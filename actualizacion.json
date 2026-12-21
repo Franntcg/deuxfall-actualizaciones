@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 84,
-  "notas": "Tanda 3 de cartas",
+  "parche": 85,
+  "notas": "Tanda 4 de cartas",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-84-windows.pck",
-      "bytes": 72609256,
-      "sha256": "33dc59fa6493246cf8aa2a68f1dc697c52015c7ba7bf45bb5a6e6dc8ea17c248"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-85-windows.pck",
+      "bytes": 72678104,
+      "sha256": "868b8650d9e514d9b4092f448360a58ea7e3435afc5a558d48a20befaa054539"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-84-android.pck",
-      "bytes": 72609256,
-      "sha256": "33dc59fa6493246cf8aa2a68f1dc697c52015c7ba7bf45bb5a6e6dc8ea17c248"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-85-android.pck",
+      "bytes": 72678104,
+      "sha256": "868b8650d9e514d9b4092f448360a58ea7e3435afc5a558d48a20befaa054539"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-84-linux.pck",
-      "bytes": 72609256,
-      "sha256": "33dc59fa6493246cf8aa2a68f1dc697c52015c7ba7bf45bb5a6e6dc8ea17c248"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-85-linux.pck",
+      "bytes": 72678104,
+      "sha256": "868b8650d9e514d9b4092f448360a58ea7e3435afc5a558d48a20befaa054539"
     }
   },
   "instaladores": {}
