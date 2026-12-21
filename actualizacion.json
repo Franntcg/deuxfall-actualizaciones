@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 85,
-  "notas": "Tanda 4 de cartas",
+  "parche": 86,
+  "notas": "Tanda 5 de cartas: Manto, Garras, Halcolancero, Kraken, Krioguron, Laan",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-85-windows.pck",
-      "bytes": 72678104,
-      "sha256": "868b8650d9e514d9b4092f448360a58ea7e3435afc5a558d48a20befaa054539"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-86-windows.pck",
+      "bytes": 72789848,
+      "sha256": "27b08cb455e4f46adf4921073fe5f4dc3af94971ae313f16414f35f584889b84"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-85-android.pck",
-      "bytes": 72678104,
-      "sha256": "868b8650d9e514d9b4092f448360a58ea7e3435afc5a558d48a20befaa054539"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-86-android.pck",
+      "bytes": 72789848,
+      "sha256": "27b08cb455e4f46adf4921073fe5f4dc3af94971ae313f16414f35f584889b84"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-85-linux.pck",
-      "bytes": 72678104,
-      "sha256": "868b8650d9e514d9b4092f448360a58ea7e3435afc5a558d48a20befaa054539"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-86-linux.pck",
+      "bytes": 72789848,
+      "sha256": "27b08cb455e4f46adf4921073fe5f4dc3af94971ae313f16414f35f584889b84"
     }
   },
   "instaladores": {}
