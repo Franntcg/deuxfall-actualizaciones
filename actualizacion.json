@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 92,
-  "notas": "6 cartas nuevas de Profundidades oscuras: Creador de mareas, Cuerda, Dado maldito, Nokk'lia, Banquete y Cocinero",
+  "parche": 93,
+  "notas": "La Cuerda también se juega en el turno del rival",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-92-windows.pck",
-      "bytes": 78785244,
-      "sha256": "fa512764c8f983f10fe9bb6bfc6f930d38144fab5f04242c5fff274c4f7affbe"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-93-windows.pck",
+      "bytes": 78786956,
+      "sha256": "ce8de47388a4cdf9a1fa17bb9e06560fa29385c2accab79b072673381ad4ff55"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-92-android.pck",
-      "bytes": 78785244,
-      "sha256": "fa512764c8f983f10fe9bb6bfc6f930d38144fab5f04242c5fff274c4f7affbe"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-93-android.pck",
+      "bytes": 78786956,
+      "sha256": "ce8de47388a4cdf9a1fa17bb9e06560fa29385c2accab79b072673381ad4ff55"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-92-linux.pck",
-      "bytes": 78785244,
-      "sha256": "fa512764c8f983f10fe9bb6bfc6f930d38144fab5f04242c5fff274c4f7affbe"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-93-linux.pck",
+      "bytes": 78786956,
+      "sha256": "ce8de47388a4cdf9a1fa17bb9e06560fa29385c2accab79b072673381ad4ff55"
     }
   },
   "instaladores": {}
