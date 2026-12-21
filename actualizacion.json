@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 88,
-  "notas": "9 cartas nuevas de Plumas de guerra",
+  "parche": 89,
+  "notas": "Vigilante de los cielos ahora es Volador iniciado",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-88-windows.pck",
-      "bytes": 74405988,
-      "sha256": "88ff07919f1c5da636672825faef0b5f6ff0cb548ca0c2f09a48a24320f8d4d8"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-89-windows.pck",
+      "bytes": 74408916,
+      "sha256": "5c774c230e154bfb5bf5425ef25d0093767c78f16f8483de5f8e34e87625cdcf"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-88-android.pck",
-      "bytes": 74405988,
-      "sha256": "88ff07919f1c5da636672825faef0b5f6ff0cb548ca0c2f09a48a24320f8d4d8"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-89-android.pck",
+      "bytes": 74408916,
+      "sha256": "5c774c230e154bfb5bf5425ef25d0093767c78f16f8483de5f8e34e87625cdcf"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-88-linux.pck",
-      "bytes": 74405988,
-      "sha256": "88ff07919f1c5da636672825faef0b5f6ff0cb548ca0c2f09a48a24320f8d4d8"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-89-linux.pck",
+      "bytes": 74408916,
+      "sha256": "5c774c230e154bfb5bf5425ef25d0093767c78f16f8483de5f8e34e87625cdcf"
     }
   },
   "instaladores": {}
