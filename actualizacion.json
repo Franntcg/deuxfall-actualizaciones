@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 93,
-  "notas": "La Cuerda también se juega en el turno del rival",
+  "parche": 94,
+  "notas": "Preparativos para lo que viene",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-93-windows.pck",
-      "bytes": 78786956,
-      "sha256": "ce8de47388a4cdf9a1fa17bb9e06560fa29385c2accab79b072673381ad4ff55"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-94-windows.pck",
+      "bytes": 79892992,
+      "sha256": "725f69afcabb766445edf171e5ceb76993c3fb95346aa9a01a3733f82447699d"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-93-android.pck",
-      "bytes": 78786956,
-      "sha256": "ce8de47388a4cdf9a1fa17bb9e06560fa29385c2accab79b072673381ad4ff55"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-94-android.pck",
+      "bytes": 79892992,
+      "sha256": "725f69afcabb766445edf171e5ceb76993c3fb95346aa9a01a3733f82447699d"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-93-linux.pck",
-      "bytes": 78786956,
-      "sha256": "ce8de47388a4cdf9a1fa17bb9e06560fa29385c2accab79b072673381ad4ff55"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-94-linux.pck",
+      "bytes": 79892992,
+      "sha256": "725f69afcabb766445edf171e5ceb76993c3fb95346aa9a01a3733f82447699d"
     }
   },
   "instaladores": {}
