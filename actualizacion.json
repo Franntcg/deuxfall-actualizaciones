@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 94,
-  "notas": "Preparativos para lo que viene",
+  "parche": 95,
+  "notas": "Preparativos",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-94-windows.pck",
-      "bytes": 79892992,
-      "sha256": "725f69afcabb766445edf171e5ceb76993c3fb95346aa9a01a3733f82447699d"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-95-windows.pck",
+      "bytes": 81657172,
+      "sha256": "202b46128b2f9d78e872c723bb7bb0db861687e533cb34e8e5a45171f745490a"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-94-android.pck",
-      "bytes": 79892992,
-      "sha256": "725f69afcabb766445edf171e5ceb76993c3fb95346aa9a01a3733f82447699d"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-95-android.pck",
+      "bytes": 81657172,
+      "sha256": "202b46128b2f9d78e872c723bb7bb0db861687e533cb34e8e5a45171f745490a"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-94-linux.pck",
-      "bytes": 79892992,
-      "sha256": "725f69afcabb766445edf171e5ceb76993c3fb95346aa9a01a3733f82447699d"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-95-linux.pck",
+      "bytes": 81657172,
+      "sha256": "202b46128b2f9d78e872c723bb7bb0db861687e533cb34e8e5a45171f745490a"
     }
   },
   "instaladores": {}
