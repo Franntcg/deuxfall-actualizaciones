@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 95,
+  "parche": 96,
   "notas": "Preparativos",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-95-windows.pck",
-      "bytes": 81657172,
-      "sha256": "202b46128b2f9d78e872c723bb7bb0db861687e533cb34e8e5a45171f745490a"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-96-windows.pck",
+      "bytes": 83330596,
+      "sha256": "707d89f0abb3cef82bc6c60f49a3b53fdadbc7924323ef2bbc9631eb32ad9423"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-95-android.pck",
-      "bytes": 81657172,
-      "sha256": "202b46128b2f9d78e872c723bb7bb0db861687e533cb34e8e5a45171f745490a"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-96-android.pck",
+      "bytes": 83330596,
+      "sha256": "707d89f0abb3cef82bc6c60f49a3b53fdadbc7924323ef2bbc9631eb32ad9423"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-95-linux.pck",
-      "bytes": 81657172,
-      "sha256": "202b46128b2f9d78e872c723bb7bb0db861687e533cb34e8e5a45171f745490a"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-96-linux.pck",
+      "bytes": 83330596,
+      "sha256": "707d89f0abb3cef82bc6c60f49a3b53fdadbc7924323ef2bbc9631eb32ad9423"
     }
   },
   "instaladores": {}
