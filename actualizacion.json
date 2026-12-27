@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 96,
-  "notas": "Preparativos",
+  "parche": 97,
+  "notas": "Preparativos y arreglo del Guante reliquia",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-96-windows.pck",
-      "bytes": 83330596,
-      "sha256": "707d89f0abb3cef82bc6c60f49a3b53fdadbc7924323ef2bbc9631eb32ad9423"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-97-windows.pck",
+      "bytes": 85639200,
+      "sha256": "b186b8416d0d7e8d37efd73f5c41f6a04137e12bafbc497a11058475d3a5200b"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-96-android.pck",
-      "bytes": 83330596,
-      "sha256": "707d89f0abb3cef82bc6c60f49a3b53fdadbc7924323ef2bbc9631eb32ad9423"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-97-android.pck",
+      "bytes": 85639200,
+      "sha256": "b186b8416d0d7e8d37efd73f5c41f6a04137e12bafbc497a11058475d3a5200b"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-96-linux.pck",
-      "bytes": 83330596,
-      "sha256": "707d89f0abb3cef82bc6c60f49a3b53fdadbc7924323ef2bbc9631eb32ad9423"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-97-linux.pck",
+      "bytes": 85639200,
+      "sha256": "b186b8416d0d7e8d37efd73f5c41f6a04137e12bafbc497a11058475d3a5200b"
     }
   },
   "instaladores": {}
