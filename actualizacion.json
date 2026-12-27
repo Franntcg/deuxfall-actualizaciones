@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 97,
-  "notas": "Preparativos y arreglo del Guante reliquia",
+  "parche": 98,
+  "notas": "10 cartas más de Caos demoníaco (oculto)",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-97-windows.pck",
-      "bytes": 85639200,
-      "sha256": "b186b8416d0d7e8d37efd73f5c41f6a04137e12bafbc497a11058475d3a5200b"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-98-windows.pck",
+      "bytes": 87800944,
+      "sha256": "344e94071082eb4497b59a624030a1a6b7c0f9e69a9117b0708085123feb2052"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-97-android.pck",
-      "bytes": 85639200,
-      "sha256": "b186b8416d0d7e8d37efd73f5c41f6a04137e12bafbc497a11058475d3a5200b"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-98-android.pck",
+      "bytes": 87800944,
+      "sha256": "344e94071082eb4497b59a624030a1a6b7c0f9e69a9117b0708085123feb2052"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-97-linux.pck",
-      "bytes": 85639200,
-      "sha256": "b186b8416d0d7e8d37efd73f5c41f6a04137e12bafbc497a11058475d3a5200b"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-98-linux.pck",
+      "bytes": 87800944,
+      "sha256": "344e94071082eb4497b59a624030a1a6b7c0f9e69a9117b0708085123feb2052"
     }
   },
   "instaladores": {}
