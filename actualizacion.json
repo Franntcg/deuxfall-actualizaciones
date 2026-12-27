@@ -1,22 +1,22 @@
 {
   "instalador": 1,
-  "parche": 100,
-  "notas": "Deidades de Caos demoníaco (oculto)",
+  "parche": 101,
+  "notas": "Héroes de Caos demoníaco (oculto)",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-100-windows.pck",
-      "bytes": 91598760,
-      "sha256": "559788bb9781f3d66e6a4da4daeeaa8e03c16bcae800f6f1192d9808f6dbc684"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-101-windows.pck",
+      "bytes": 93187172,
+      "sha256": "2dffd3d4c4f33d52e6f2894b04ba2c5e3213458e4122e2ca6e6a142aacc52b47"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-100-android.pck",
-      "bytes": 91598760,
-      "sha256": "559788bb9781f3d66e6a4da4daeeaa8e03c16bcae800f6f1192d9808f6dbc684"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-101-android.pck",
+      "bytes": 93187172,
+      "sha256": "2dffd3d4c4f33d52e6f2894b04ba2c5e3213458e4122e2ca6e6a142aacc52b47"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-100-linux.pck",
-      "bytes": 91598760,
-      "sha256": "559788bb9781f3d66e6a4da4daeeaa8e03c16bcae800f6f1192d9808f6dbc684"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-101-linux.pck",
+      "bytes": 93187172,
+      "sha256": "2dffd3d4c4f33d52e6f2894b04ba2c5e3213458e4122e2ca6e6a142aacc52b47"
     }
   },
   "instaladores": {}
