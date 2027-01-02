@@ -1,23 +1,28 @@
 {
-  "instalador": 1,
-  "parche": 102,
-  "notas": "Ventanas fijas, letra más grande en el celular, Mi colección y tienda renovadas, Novedades con su botón, editor con arrastre y deshacer",
+  "instalador": 2,
+  "parche": 104,
+  "notas": "Panteón y cementerio en una ventana ordenada, y la carta en grande ya no se sale de la pantalla.",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-102-windows.pck",
-      "bytes": 94995396,
-      "sha256": "619b3c72be8f014298c1fa54d1ad21a955a8130fa7a01badc9dc32fcd62ca607"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-104-windows.pck",
+      "bytes": 291412,
+      "sha256": "36cf2ee96590318162de06da9343e9aedaafc85ea884de2ac54e447aadb50488"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-102-android.pck",
-      "bytes": 94995396,
-      "sha256": "619b3c72be8f014298c1fa54d1ad21a955a8130fa7a01badc9dc32fcd62ca607"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-104-android.pck",
+      "bytes": 291412,
+      "sha256": "36cf2ee96590318162de06da9343e9aedaafc85ea884de2ac54e447aadb50488"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-102-linux.pck",
-      "bytes": 94995396,
-      "sha256": "619b3c72be8f014298c1fa54d1ad21a955a8130fa7a01badc9dc32fcd62ca607"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-104-linux.pck",
+      "bytes": 291412,
+      "sha256": "36cf2ee96590318162de06da9343e9aedaafc85ea884de2ac54e447aadb50488"
     }
   },
-  "instaladores": {}
+  "instaladores": {},
+  "cambiados": [
+    "res://datos/novedades.json",
+    "res://scripts/mesa/mesa.gd"
+  ],
+  "reiniciar": false
 }
