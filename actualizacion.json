@@ -1,28 +1,30 @@
 {
   "instalador": 2,
-  "parche": 104,
-  "notas": "Panteón y cementerio en una ventana ordenada, y la carta en grande ya no se sale de la pantalla.",
+  "parche": 105,
+  "notas": "Ventanas para búsquedas y preguntas, botón Efecto, sobres con ilustración",
   "archivos": {
     "windows": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-104-windows.pck",
-      "bytes": 291412,
-      "sha256": "36cf2ee96590318162de06da9343e9aedaafc85ea884de2ac54e447aadb50488"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-105-windows.pck",
+      "bytes": 487104,
+      "sha256": "197c7d621fd037d72002e5c585ae26f7bd96dc8a4a4827f9c581876e1e00e5cd"
     },
     "android": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-104-android.pck",
-      "bytes": 291412,
-      "sha256": "36cf2ee96590318162de06da9343e9aedaafc85ea884de2ac54e447aadb50488"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-105-android.pck",
+      "bytes": 487104,
+      "sha256": "197c7d621fd037d72002e5c585ae26f7bd96dc8a4a4827f9c581876e1e00e5cd"
     },
     "linux": {
-      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-104-linux.pck",
-      "bytes": 291412,
-      "sha256": "36cf2ee96590318162de06da9343e9aedaafc85ea884de2ac54e447aadb50488"
+      "url": "https://raw.githubusercontent.com/Franntcg/deuxfall-actualizaciones/main/parches/parche-105-linux.pck",
+      "bytes": 487104,
+      "sha256": "197c7d621fd037d72002e5c585ae26f7bd96dc8a4a4827f9c581876e1e00e5cd"
     }
   },
   "instaladores": {},
   "cambiados": [
     "res://datos/novedades.json",
-    "res://scripts/mesa/mesa.gd"
+    "res://scripts/cuenta.gd",
+    "res://scripts/mesa/mesa.gd",
+    "res://scripts/tarjeta_mazo.gd"
   ],
   "reiniciar": false
 }
